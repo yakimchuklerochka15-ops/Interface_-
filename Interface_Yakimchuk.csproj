@@ -34,6 +34,7 @@
     <Compile Include="MainWindow.xaml.cs"><DependentUpon>MainWindow.xaml</DependentUpon></Compile>
     <Compile Include="Models\Users.cs" /><Compile Include="Models\Messages.cs" />
     <Compile Include="Interfaces\IUsers.cs" /><Compile Include="Interfaces\IMessages.cs" />
+    <Compile Include="Classes\UsersContext.cs" /><Compile Include="Classes\MessagesContext.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
