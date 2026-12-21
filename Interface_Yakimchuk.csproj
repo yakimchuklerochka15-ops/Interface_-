@@ -32,10 +32,17 @@
     <Compile Include="App.xaml.cs"><DependentUpon>App.xaml</DependentUpon></Compile>
     <Page Include="MainWindow.xaml"><Generator>MSBuild:Compile</Generator><SubType>Designer</SubType></Page>
     <Compile Include="MainWindow.xaml.cs"><DependentUpon>MainWindow.xaml</DependentUpon></Compile>
+    <Page Include="Elements\Users.xaml"><Generator>MSBuild:Compile</Generator><SubType>Designer</SubType></Page>
+    <Compile Include="Elements\Users.xaml.cs"><DependentUpon>Users.xaml</DependentUpon></Compile>
+    <Page Include="Elements\Messages.xaml"><Generator>MSBuild:Compile</Generator><SubType>Designer</SubType></Page>
+    <Compile Include="Elements\Messages.xaml.cs"><DependentUpon>Messages.xaml</DependentUpon></Compile>
     <Compile Include="Models\Users.cs" /><Compile Include="Models\Messages.cs" />
     <Compile Include="Interfaces\IUsers.cs" /><Compile Include="Interfaces\IMessages.cs" />
     <Compile Include="Classes\UsersContext.cs" /><Compile Include="Classes\MessagesContext.cs" />
     <Compile Include="Properties\AssemblyInfo.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <Resource Include="Images\image-1.png" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>

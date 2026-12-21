@@ -1,0 +1,15 @@
+<UserControl x:Class="Interface_Yakimchuk.Elements.Messages"
+             xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             MouseDoubleClick="DeleteMessage">
+    <Grid Height="70" Background="#202020" Margin="5">
+        <Image Source="/Interface_Yakimchuk;component/Images/image-1.png"
+               Width="42" Height="42" Margin="8,0,0,0"
+               HorizontalAlignment="Left" VerticalAlignment="Top" />
+        <TextBlock x:Name="Message" Margin="60,5,5,24" Padding="5"
+                   TextWrapping="Wrap" Foreground="White" />
+        <TextBlock x:Name="Date" Margin="0,0,8,5" Height="18"
+                   Foreground="#BBBBBB" FontSize="11"
+                   VerticalAlignment="Bottom" HorizontalAlignment="Right" />
+    </Grid>
+</UserControl>
